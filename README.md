@@ -1,4 +1,4 @@
-<h1>Hi, I'm Sarah Oliver! <br/><a>Affiliate Broker</a>,<a>Realtor</a>,<a>Data Scientist</a>, <a>Data Analyst</a>, </a>Engineer</h1>
+<h1>Hi, I'm Sarah Oliver! <br/><a>Affiliate Broker</a>, <a>Realtor</a>, <a>Data Scientist</a>, <a>Data Analyst</a>, </a>Engineer</h1>
 
     
 <h2> <img src="https://i.imgur.com/1JMKEiC.png" alt="Award Icon" style="height: 1em; vertical-align: middle;"> Awards and Certifications</h2>
